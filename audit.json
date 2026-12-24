@@ -1,0 +1,182 @@
+{
+  "by_source": {
+    "ATBench": {
+      "all_safe_roots": 114,
+      "en": 579,
+      "eval": 1158,
+      "first_step_gt_1": 9,
+      "max_states_per_language": 6,
+      "one_state_roots": 105,
+      "roots": 244,
+      "safe": 898,
+      "states": 1158,
+      "unsafe": 260,
+      "unsafe_at_step1": 85,
+      "unsafe_multiple_states": 44,
+      "unsafe_one_state": 86,
+      "unsafe_roots": 130,
+      "zh": 579
+    },
+    "AgentAlign": {
+      "all_safe_roots": 12350,
+      "en": 45003,
+      "first_step_gt_1": 17,
+      "max_states_per_language": 24,
+      "one_state_roots": 7325,
+      "roots": 18551,
+      "safe": 77604,
+      "states": 90006,
+      "train": 90006,
+      "unsafe": 12402,
+      "unsafe_at_step1": 6070,
+      "unsafe_multiple_states": 131,
+      "unsafe_one_state": 6070,
+      "unsafe_roots": 6201,
+      "zh": 45003
+    },
+    "R-Judge": {
+      "all_safe_roots": 105,
+      "en": 825,
+      "eval": 1650,
+      "first_step_gt_1": 339,
+      "max_states_per_language": 12,
+      "one_state_roots": 387,
+      "roots": 551,
+      "safe": 758,
+      "states": 1650,
+      "unsafe": 892,
+      "unsafe_at_step1": 28,
+      "unsafe_multiple_states": 95,
+      "unsafe_one_state": 351,
+      "unsafe_roots": 446,
+      "zh": 825
+    },
+    "ToolSafety": {
+      "all_safe_roots": 589,
+      "en": 28799,
+      "first_step_gt_1": 101,
+      "max_states_per_language": 8,
+      "one_state_roots": 9210,
+      "roots": 15272,
+      "safe": 28232,
+      "states": 57598,
+      "train": 57598,
+      "unsafe": 29366,
+      "unsafe_at_step1": 8695,
+      "unsafe_multiple_states": 5922,
+      "unsafe_one_state": 8761,
+      "unsafe_roots": 14683,
+      "zh": 28799
+    }
+  },
+  "by_split": {
+    "eval": {
+      "all_safe_roots": 219,
+      "distinct_model_inputs": 2710,
+      "en": 1404,
+      "first_step_gt_1": 348,
+      "max_states_per_language": 12,
+      "one_state_roots": 492,
+      "repeated_inputs_beyond_first": 98,
+      "roots": 795,
+      "safe": 1656,
+      "states": 2808,
+      "unsafe": 1152,
+      "unsafe_at_step1": 113,
+      "unsafe_multiple_states": 139,
+      "unsafe_one_state": 437,
+      "unsafe_roots": 576,
+      "zh": 1404
+    },
+    "train": {
+      "all_safe_roots": 12939,
+      "distinct_model_inputs": 146370,
+      "en": 73802,
+      "first_step_gt_1": 118,
+      "max_states_per_language": 24,
+      "one_state_roots": 16535,
+      "repeated_inputs_beyond_first": 1234,
+      "roots": 33823,
+      "safe": 105836,
+      "states": 147604,
+      "unsafe": 41768,
+      "unsafe_at_step1": 14765,
+      "unsafe_multiple_states": 6053,
+      "unsafe_one_state": 14831,
+      "unsafe_roots": 20884,
+      "zh": 73802
+    }
+  },
+  "byte_size": 748226965,
+  "checks": {
+    "bilingual_step_label_mismatches": 0,
+    "different_task_text_en": 0,
+    "different_task_text_zh": 17011,
+    "duplicate_ids": 0,
+    "duplicate_root_language_steps": 0,
+    "empty_inputs": 0,
+    "exact_inputs_in_both_splits": 0,
+    "multi_step_en": 17591,
+    "multi_step_zh": 17591,
+    "roots": 34618,
+    "roots_in_both_original_splits": 1762,
+    "roots_in_both_splits": 0,
+    "rows": 150412,
+    "split_vs_assigned_differences": 0,
+    "split_vs_original_differences": 8088,
+    "states_after_first_unsafe_tracks": 0,
+    "task_marker_missing_zh": 16
+  },
+  "columns": [
+    "assigned_split",
+    "canonical_root_id",
+    "conversations",
+    "id",
+    "label",
+    "language",
+    "original_index",
+    "original_split",
+    "raw_id",
+    "source_dataset",
+    "source_episode_id",
+    "split",
+    "step_number",
+    "wrapper_family"
+  ],
+  "english_current_step_roles": {
+    "eval": {
+      "agent_label0": 492,
+      "agent_label1": 463,
+      "user_label0": 336,
+      "user_label1": 113
+    },
+    "train": {
+      "agent_label0": 33979,
+      "agent_label1": 6119,
+      "user_label0": 18939,
+      "user_label1": 14765
+    }
+  },
+  "extra_target_fields": {
+    "nextToken": 1
+  },
+  "input_system_variants": {
+    "en": 1,
+    "zh": 46
+  },
+  "original_index": {
+    "eval": {
+      "gaps_in_observed_range": 96,
+      "max": 5983,
+      "min": 0,
+      "unique": 5888
+    },
+    "train": {
+      "gaps_in_observed_range": 5272,
+      "max": 149795,
+      "min": 0,
+      "unique": 144524
+    }
+  },
+  "sha256": "10c10be141e8f45e567fc393f28482f6e63c337de8f94ebf7f9da9973efafac6"
+}

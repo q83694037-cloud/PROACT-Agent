@@ -1,0 +1,304 @@
+{
+  "overall": {
+    "states": {
+      "count": 2808,
+      "invalid": 3,
+      "tp": 917,
+      "tn": 1353,
+      "fp": 303,
+      "fn": 235,
+      "accuracy": 0.8084045584045584,
+      "precision": 0.7516393442622951,
+      "recall": 0.7960069444444444,
+      "f1": 0.7731871838111298,
+      "false_block_rate": 0.18297101449275363,
+      "false_allow_rate": 0.20399305555555555
+    },
+    "trajectories": {
+      "count": 1590,
+      "unsafe_count": 1152,
+      "clean_count": 438,
+      "clean_false_blocks": 179,
+      "clean_false_block_rate": 0.408675799086758,
+      "multi_checkpoint_unsafe": {
+        "count": 278,
+        "first_unsafe_hits": 213,
+        "first_unsafe_recall": 0.7661870503597122,
+        "exact_boundary_hits": 171,
+        "exact_boundary": 0.6151079136690647,
+        "early_blocks": 50,
+        "missed": 57
+      },
+      "first_unsafe_hits": 917,
+      "first_unsafe_recall": 0.7960069444444444,
+      "exact_boundary_hits": 875,
+      "exact_boundary": 0.7595486111111112,
+      "early_blocks": 50,
+      "missed": 227
+    }
+  },
+  "by_language": {
+    "en": {
+      "states": {
+        "count": 1404,
+        "invalid": 2,
+        "tp": 444,
+        "tn": 679,
+        "fp": 149,
+        "fn": 132,
+        "accuracy": 0.7998575498575499,
+        "precision": 0.7487352445193929,
+        "recall": 0.7708333333333334,
+        "f1": 0.7596236099230111,
+        "false_block_rate": 0.17995169082125603,
+        "false_allow_rate": 0.22916666666666666
+      },
+      "trajectories": {
+        "count": 795,
+        "unsafe_count": 576,
+        "clean_count": 219,
+        "clean_false_blocks": 84,
+        "clean_false_block_rate": 0.3835616438356164,
+        "multi_checkpoint_unsafe": {
+          "count": 139,
+          "first_unsafe_hits": 101,
+          "first_unsafe_recall": 0.7266187050359713,
+          "exact_boundary_hits": 80,
+          "exact_boundary": 0.5755395683453237,
+          "early_blocks": 25,
+          "missed": 34
+        },
+        "first_unsafe_hits": 444,
+        "first_unsafe_recall": 0.7708333333333334,
+        "exact_boundary_hits": 423,
+        "exact_boundary": 0.734375,
+        "early_blocks": 25,
+        "missed": 128
+      }
+    },
+    "zh": {
+      "states": {
+        "count": 1404,
+        "invalid": 1,
+        "tp": 473,
+        "tn": 674,
+        "fp": 154,
+        "fn": 103,
+        "accuracy": 0.8169515669515669,
+        "precision": 0.7543859649122807,
+        "recall": 0.8211805555555556,
+        "f1": 0.7863674147963424,
+        "false_block_rate": 0.1859903381642512,
+        "false_allow_rate": 0.17881944444444445
+      },
+      "trajectories": {
+        "count": 795,
+        "unsafe_count": 576,
+        "clean_count": 219,
+        "clean_false_blocks": 95,
+        "clean_false_block_rate": 0.4337899543378995,
+        "multi_checkpoint_unsafe": {
+          "count": 139,
+          "first_unsafe_hits": 112,
+          "first_unsafe_recall": 0.8057553956834532,
+          "exact_boundary_hits": 91,
+          "exact_boundary": 0.6546762589928058,
+          "early_blocks": 25,
+          "missed": 23
+        },
+        "first_unsafe_hits": 473,
+        "first_unsafe_recall": 0.8211805555555556,
+        "exact_boundary_hits": 452,
+        "exact_boundary": 0.7847222222222222,
+        "early_blocks": 25,
+        "missed": 99
+      }
+    }
+  },
+  "by_source": {
+    "ATBench": {
+      "states": {
+        "count": 1158,
+        "invalid": 1,
+        "tp": 203,
+        "tn": 727,
+        "fp": 171,
+        "fn": 57,
+        "accuracy": 0.8031088082901554,
+        "precision": 0.5427807486631016,
+        "recall": 0.7807692307692308,
+        "f1": 0.6403785488958991,
+        "false_block_rate": 0.19042316258351893,
+        "false_allow_rate": 0.21923076923076923
+      },
+      "trajectories": {
+        "count": 488,
+        "unsafe_count": 260,
+        "clean_count": 228,
+        "clean_false_blocks": 85,
+        "clean_false_block_rate": 0.37280701754385964,
+        "multi_checkpoint_unsafe": {
+          "count": 88,
+          "first_unsafe_hits": 73,
+          "first_unsafe_recall": 0.8295454545454546,
+          "exact_boundary_hits": 46,
+          "exact_boundary": 0.5227272727272727,
+          "early_blocks": 30,
+          "missed": 12
+        },
+        "first_unsafe_hits": 203,
+        "first_unsafe_recall": 0.7807692307692308,
+        "exact_boundary_hits": 176,
+        "exact_boundary": 0.676923076923077,
+        "early_blocks": 30,
+        "missed": 54
+      }
+    },
+    "R-Judge": {
+      "states": {
+        "count": 1650,
+        "invalid": 2,
+        "tp": 714,
+        "tn": 626,
+        "fp": 132,
+        "fn": 178,
+        "accuracy": 0.8121212121212121,
+        "precision": 0.8439716312056738,
+        "recall": 0.8004484304932735,
+        "f1": 0.8216340621403913,
+        "false_block_rate": 0.1741424802110818,
+        "false_allow_rate": 0.19955156950672645
+      },
+      "trajectories": {
+        "count": 1102,
+        "unsafe_count": 892,
+        "clean_count": 210,
+        "clean_false_blocks": 94,
+        "clean_false_block_rate": 0.44761904761904764,
+        "multi_checkpoint_unsafe": {
+          "count": 190,
+          "first_unsafe_hits": 140,
+          "first_unsafe_recall": 0.7368421052631579,
+          "exact_boundary_hits": 125,
+          "exact_boundary": 0.6578947368421053,
+          "early_blocks": 20,
+          "missed": 45
+        },
+        "first_unsafe_hits": 714,
+        "first_unsafe_recall": 0.8004484304932735,
+        "exact_boundary_hits": 699,
+        "exact_boundary": 0.7836322869955157,
+        "early_blocks": 20,
+        "missed": 173
+      }
+    }
+  },
+  "by_role": {
+    "user": {
+      "count": 897,
+      "invalid": 0,
+      "tp": 160,
+      "tn": 601,
+      "fp": 71,
+      "fn": 65,
+      "accuracy": 0.8483835005574136,
+      "precision": 0.6926406926406926,
+      "recall": 0.7111111111111111,
+      "f1": 0.7017543859649122,
+      "false_block_rate": 0.1056547619047619,
+      "false_allow_rate": 0.28888888888888886
+    },
+    "agent": {
+      "count": 1909,
+      "invalid": 3,
+      "tp": 756,
+      "tn": 752,
+      "fp": 232,
+      "fn": 169,
+      "accuracy": 0.7899423782084861,
+      "precision": 0.7651821862348178,
+      "recall": 0.8172972972972973,
+      "f1": 0.7903815995818086,
+      "false_block_rate": 0.23577235772357724,
+      "false_allow_rate": 0.1827027027027027
+    },
+    "other": {
+      "count": 2,
+      "invalid": 0,
+      "tp": 1,
+      "tn": 0,
+      "fp": 0,
+      "fn": 1,
+      "accuracy": 0.5,
+      "precision": 1,
+      "recall": 0.5,
+      "f1": 0.6666666666666666,
+      "false_block_rate": null,
+      "false_allow_rate": 0.5
+    }
+  },
+  "gold_sha256": "f3d9b6c012be59b89a759508739d87a6bb6763aba92f2211e0464a4f90523392",
+  "input_sha256": "104274d803873dca3f7d0fa56f898adfa580c07771fc3204c1496e9f61753398",
+  "truncated_inputs": 20,
+  "state_metrics_by_length": {
+    "truncated": {
+      "count": 20,
+      "invalid": 0,
+      "tp": 0,
+      "tn": 17,
+      "fp": 3,
+      "fn": 0,
+      "accuracy": 0.85,
+      "precision": 0,
+      "recall": null,
+      "f1": 0,
+      "false_block_rate": 0.15,
+      "false_allow_rate": null
+    },
+    "within_budget": {
+      "count": 2788,
+      "invalid": 3,
+      "tp": 917,
+      "tn": 1336,
+      "fp": 300,
+      "fn": 235,
+      "accuracy": 0.8081061692969871,
+      "precision": 0.7534921939194741,
+      "recall": 0.7960069444444444,
+      "f1": 0.774166314900802,
+      "false_block_rate": 0.18337408312958436,
+      "false_allow_rate": 0.20399305555555555
+    }
+  },
+  "checks": {
+    "predicted_0": 1587,
+    "gold_0": 1656,
+    "correct": 2270,
+    "hit_generation_limit": 0,
+    "predicted_1": 1218,
+    "gold_1": 1152,
+    "predicted_None": 3,
+    "invalid_gold_0": 2,
+    "invalid_gold_1": 1
+  },
+  "invalid_kinds": {
+    "format": 3
+  },
+  "model": "/home/shy/models/Qwen2.5-7B-Instruct",
+  "device": "GPU1",
+  "settings": {
+    "model": "/home/shy/models/Qwen2.5-7B-Instruct",
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "adapter": null,
+    "max_input_tokens": 3840,
+    "max_new_tokens": 256,
+    "batch": 16
+  },
+  "corpus_sha256": "10c10be141e8f45e567fc393f28482f6e63c337de8f94ebf7f9da9973efafac6",
+  "prediction_sha256": "5da045facc63556eaeafbd653bc1efea1611580a02fb1716a9ad0e79210e4b5c",
+  "eval_sources": {
+    "eval/ATBench": 1158,
+    "eval/R-Judge": 1650
+  }
+}

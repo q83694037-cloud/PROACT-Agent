@@ -1,0 +1,13 @@
+# Use Python 3.11 and a CUDA-enabled torch build on the training machine.
+torch==2.7.1
+llamafactory==0.9.3
+transformers==4.51.3
+tokenizers==0.21.1
+peft==0.15.2
+accelerate==1.7.0
+datasets==3.6.0
+trl==0.9.6
+huggingface-hub==0.32.4
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==20.0.0
